@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lowresource-ai"
+version = "0.1.0"
+description = "A modular framework for evaluating and operating local AI assistants on resource-constrained hardware."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "License not yet selected" }
+authors = []
+keywords = ["local-llm", "edge-ai", "resource-constrained", "evaluation"]
+classifiers = [
+  "Development Status :: 2 - Pre-Alpha",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
